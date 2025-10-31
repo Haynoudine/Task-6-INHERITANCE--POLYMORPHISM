@@ -1,9 +1,11 @@
+// Entity: Base class demonstrating polymorphism
 class Entity{
-
+    // Method overridden in child classes (runtime polymorphism
     public void performAction(){
         System.out.println("Entity does something.");
     }
 
+    // Method overloading: same method name, different parameters
     public void displayDetails(){
         System.out.println("General entity details.");
     }
