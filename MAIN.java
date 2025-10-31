@@ -12,3 +12,16 @@ class Entity{
         System.out.println(detail);
     }
 }
+class Robot extends Entity{
+    @Override
+    public void performAction(){
+        System.out.println("Robot is working.");
+    }
+}
+class Animal extends Entity{
+    @Override
+    public void performAction(){
+        System.out.println("Animal is moving.");
+    }
+}
+
