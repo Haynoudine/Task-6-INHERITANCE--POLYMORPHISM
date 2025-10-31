@@ -42,6 +42,9 @@ public class Main {
 
         a.displayDetails();
         a.displayDetails("Animal: fur and tail");
+
+        showAction(r);
+        showAction(a);
     }
 }
 
