@@ -25,6 +25,10 @@ class Animal extends Entity{
     }
 }
 public class Main {
+    public static void showAction(Entity e) {
+    e.performAction();
+    }
+
     public static void main(String[] args) {
 
         Robot r = new Robot();
