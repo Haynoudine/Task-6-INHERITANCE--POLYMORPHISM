@@ -24,4 +24,14 @@ class Animal extends Entity{
         System.out.println("Animal is moving.");
     }
 }
+public class Main {
+    public static void main(String[] args) {
+
+        Robot r = new Robot();
+        Animal a = new Animal();
+
+        r.performAction();
+        a.performAction();
+    }
+}
 
