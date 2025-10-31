@@ -40,9 +40,11 @@ public class Main {
 
         Robot r = new Robot();
         Animal a = new Animal();
+        Human h = new Human();
 
         r.performAction();
         a.performAction();
+        h.performAction();
         
         r.displayDetails();
         r.displayDetails("Robot: metal body");
@@ -50,8 +52,11 @@ public class Main {
         a.displayDetails();
         a.displayDetails("Animal: fur and tail");
 
+        h.displayDetails("Human: intelligent species");
+
         showAction(r);
         showAction(a);
+        showAction(h);
     }
 }
 
