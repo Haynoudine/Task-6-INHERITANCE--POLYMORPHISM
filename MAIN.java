@@ -32,6 +32,12 @@ public class Main {
 
         r.performAction();
         a.performAction();
+        
+        r.displayDetails();
+        r.displayDetails("Robot: metal body");
+
+        a.displayDetails();
+        a.displayDetails("Animal: fur and tail");
     }
 }
 
