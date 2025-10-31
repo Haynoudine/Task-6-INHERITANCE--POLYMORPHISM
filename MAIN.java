@@ -14,26 +14,33 @@ class Entity{
         System.out.println(detail);
     }
 }
+
 class Robot extends Entity{
+
     @Override
     public void performAction(){
         System.out.println("Robot is working.");
     }
 }
+
 class Animal extends Entity{
+
     @Override
     public void performAction(){
         System.out.println("Animal is moving.");
     }
 }
+
 class Human extends Entity {
+
     @Override
     public void performAction() {
         System.out.println("Human is thinking.");
     }
 }
 
-public class Main {
+public class MAIN {
+
     public static void showAction(Entity e) {
     e.performAction();
     }
@@ -54,6 +61,7 @@ public class Main {
         a.displayDetails();
         a.displayDetails("Animal: fur and tail");
 
+        h.displayDetails();
         h.displayDetails("Human: intelligent species");
 
         showAction(r);
