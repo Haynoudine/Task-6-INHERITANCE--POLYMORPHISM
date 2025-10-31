@@ -24,6 +24,13 @@ class Animal extends Entity{
         System.out.println("Animal is moving.");
     }
 }
+class Human extends Entity {
+    @Override
+    public void performAction() {
+        System.out.println("Human is thinking.");
+    }
+}
+
 public class Main {
     public static void showAction(Entity e) {
     e.performAction();
